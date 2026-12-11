@@ -96,7 +96,7 @@ export default function BookCover3D({ size = "md" }: { size?: "md" | "lg" }) {
 
               <div className="my-auto py-3">
                 <h2 className="display text-[1.45rem] leading-[1.22] text-cream">
-                  God&apos;s grace brought me this face
+                  God&apos;s grace brought me this far
                   <span className="mt-3 block italic text-petal">
                     and the same grace will carry me through
                   </span>

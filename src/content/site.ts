@@ -11,7 +11,7 @@ const releaseDate = new Date(launchDate).toLocaleDateString("en-GB", {
 
 export const site = {
   title: "God's Grace",
-  bookTitle: "God's grace brought me this face and the same grace will carry me through",
+  bookTitle: "God's grace brought me this far and the same grace will carry me through",
   subtitle: "From Trauma to Triumph. A story of grace that heals",
   author: "Varaidzo Pauline Chigumbu",
   /** ISO date string — drives hero/book countdowns and 28-day unlock schedule. */
@@ -27,7 +27,7 @@ export const site = {
     linkedin: "https://linkedin.com/",
     email: "hello@godsgrace.book",
     /** E.164 format, no +. Placeholder until Pauline supplies the real number. */
-    whatsapp: "263770000000",
+    whatsapp: "264811444557",
     whatsappGreeting:
       "Hello Pauline, I just visited the God's Grace website and I'd love to connect."
   },
